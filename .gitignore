@@ -1,0 +1,10 @@
+# 로컬 전용 DB 접속 정보
+src/main/java/com/eugene/common/db/db.properties
+
+# IDE / 빌드 산출물
+bin/
+build/
+.classpath
+.project
+.settings/
+.DS_Store

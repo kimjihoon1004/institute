@@ -2,9 +2,7 @@ package com.eugene.st_attend.ctrl;
 
 import java.util.ArrayList;
 import java.util.List;
-
 import org.apache.ibatis.session.SqlSession;
-
 import com.eugene.common.db.SqlSessionCtrl;
 import com.eugene.st_attend.item.StaItem;
 
@@ -104,6 +102,23 @@ public class StaCtrl extends SqlSessionCtrl{
 			session.close();
 		}
 		return success;
+	}
+	
+	public int updateMemo(StaItem staItem)	{
+		int success = -1;
+		SqlSession session = null;
+		
+		try {
+			session = sqlSessionFactory.openSession();
+			success = session.update("StaSql.updateMemo", staItem);
+		}catch(Exception e){
+			e.printStackTrace();
+		}
+		finally {
+			session.commit();
+			session.close();
+		}
+		return success; 
 	}
 
 	public int supplement(StaItem staItem)	{

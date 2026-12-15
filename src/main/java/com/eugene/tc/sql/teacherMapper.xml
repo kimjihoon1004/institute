@@ -23,7 +23,7 @@
         </if>
    </select>
     
-   <select id="teacherInform" parameterType="TeacherItem" resultType="TeacherItem">
+   <select id="teacherInformation" parameterType="TeacherItem" resultType="TeacherItem">
        SELECT tc_name as tcName,
               tc_Id as tcId,
               tc_date as tcDate,
@@ -55,7 +55,7 @@
    </update>
    
    <select id="retrieveTeacher" resultType="TeacherItem">
-        SELECT tc_name as tcName, tc_id as tcId
+        SELECT tc_name as tcName, tc_id as tcId, tc_mail as tcMail
         FROM tc;
    </select>
   

@@ -4,7 +4,7 @@ import java.util.List;
 import java.util.ArrayList;
 
 public class TeacherItem {
-  private String tcId, tcName, tcDate, tcGender, tcPhone, tcMemo, tcPw, tcIssuper ;
+  private String tcId, tcName, tcDate, tcGender, tcPhone, tcMemo, tcPw, tcIssuper, tcMail;
 
   public String getId() {
     return tcId;
@@ -61,6 +61,14 @@ public class TeacherItem {
   public void setPhone(String phone) {
     this.tcPhone = phone;
   }
+
+public String getTcMail() {
+	return tcMail;
+}
+
+public void setTcMail(String tcMail) {
+	this.tcMail = tcMail;
+}
 
   
 }

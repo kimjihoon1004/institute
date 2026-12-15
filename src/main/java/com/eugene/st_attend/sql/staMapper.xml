@@ -46,7 +46,7 @@
     
     <select id="retrieveAttend" parameterType="String" resultType="StaItem">
         select st_attend_in as staIn, st_id as staId, st_attend_out as staOut,
-        st_attend_absent as staAbsent
+        st_attend_absent as staAbsent, st_attend_id as staAttendId, st_attend_memo as staMemo
         from st_attend
         where st_attend_in like concat(#{date}, '%')
         order by st_attend_in asc;
@@ -67,7 +67,7 @@
     </select>
 
     <select id="retrieveAbsent" resultType="StaItem" parameterType="String">
-        SELECT st_id as staId, st_attend_id as staAttendId
+        SELECT st_id as staId, st_attend_id as staAttendId, st_attend_memo as staMemo
         FROM st_attend
         WHERE st_attend_absent = #{date}; 
     </select>
@@ -95,4 +95,10 @@
         st_attend_out = null
         WHERE st_id = #{staId} and st_attend_in = #{staIn};
     </update>    
+    
+    <update id="updateMemo" parameterType="StaItem">
+        UPDATE st_attend SET
+        st_attend_memo = #{staMemo}
+        WHERE st_id = #{staId} and st_attend_id = #{staAttendId};
+    </update>
 </mapper>

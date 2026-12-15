@@ -6,6 +6,15 @@ public class StaItem {
 	private String staOut;
 	private String staAbsent;
 	private String staAttendId;
+	private String staMemo;
+	
+	public void setStaMemo(String staMemo)	{
+		this.staMemo = staMemo;
+	}
+	
+	public String getStaMemo()	{
+		return staMemo;
+	}
 	
 	public String getStaAttendId() {
 		return staAttendId;

@@ -1,4 +1,4 @@
-package com.eugene.tcAttend.item;
+package com.eugene.tc_attend.item;
 
 public class TcAttendItem {
 	private int tcAttendId;

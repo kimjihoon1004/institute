@@ -32,7 +32,7 @@ public class TeacherCheckControl extends SqlSessionCtrl {
 		
 		try {
 			session = sqlSessionFactory.openSession();
-			teacherItems = session.selectOne("Testt.teacherInform", teacheritem);
+			teacherItems = session.selectOne("Testt.teacherInformation", teacheritem);
 		}catch(Exception e){
 			e.printStackTrace();
 		}
@@ -42,13 +42,13 @@ public class TeacherCheckControl extends SqlSessionCtrl {
 		return teacherItems;
 	}
 	
-	public TeacherItem teacherDelete(TeacherItem teacheritem) {
-		TeacherItem teacherItems = new TeacherItem();
+	public int teacherDelete(TeacherItem teacheritem) {
+		int success = -1;
 		SqlSession session = null;
 		
 		try {
 			session = sqlSessionFactory.openSession();
-			teacherItems = session.selectOne("Testt.teacherDelete", teacheritem);
+			success = session.delete("Testt.teacherDelete", teacheritem);
 		}catch(Exception e){
 			e.printStackTrace();
 		}
@@ -56,7 +56,7 @@ public class TeacherCheckControl extends SqlSessionCtrl {
 			session.commit();
 			session.close();
 		}
-		return teacherItems;
+		return success;
 	}
 	
 	public TeacherItem teacherUpdate(TeacherItem teacheritem) {

@@ -1,0 +1,4 @@
+# db.properties로 복사한 뒤 값을 채우세요.
+db.url=jdbc:mariadb://127.0.0.1:3306/institute
+db.username=root
+db.password=YOUR_DB_PASSWORD

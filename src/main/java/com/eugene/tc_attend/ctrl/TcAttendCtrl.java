@@ -1,7 +1,7 @@
-package com.eugene.tcAttend.ctrl;
+package com.eugene.tc_attend.ctrl;
 
 import com.eugene.common.db.*;
-import com.eugene.tcAttend.item.TcAttendItem;
+import com.eugene.tc_attend.item.TcAttendItem;
 
 import java.util.List;
 import java.util.ArrayList;
