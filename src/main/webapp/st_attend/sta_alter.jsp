@@ -129,7 +129,7 @@ int p = 0;
     	    	   out.print("X");
     	       } else  {
     	    	   String temp = staList.get(i).getStaIn();
-    	    	   out.print(temp.substring(temp.indexOf(" "), temp.indexOf(".")));
+    	    	   out.print(temp.substring(temp.indexOf(" "), (temp.indexOf(".") < 0 ? temp.length() : temp.indexOf("."))));
     	       }
     	       %>
     	       </center>
@@ -153,7 +153,7 @@ int p = 0;
     	    	   out.print("X");
     	       } else  {
     	    	   String temp = staList.get(i).getStaOut(); 
-    	    	   out.print(temp.substring(temp.indexOf(" "), temp.indexOf(".")));
+    	    	   out.print(temp.substring(temp.indexOf(" "), (temp.indexOf(".") < 0 ? temp.length() : temp.indexOf("."))));
     	       }
     	       %>
     	       </center>

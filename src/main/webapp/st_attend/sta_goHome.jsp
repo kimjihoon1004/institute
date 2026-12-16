@@ -55,7 +55,7 @@ if(staList.size() != 0)   {
             <% 
             for(int i = 0; i < staList.size(); i++) {
             	String a = staList.get(i).getStaIn();
-                String b = a.substring(a.indexOf(" ")+1, a.indexOf("."));
+                String b = a.substring(a.indexOf(" ")+1, (a.indexOf(".") < 0 ? a.length() : a.indexOf(".")));
             %>
             <tr>
                 <td>

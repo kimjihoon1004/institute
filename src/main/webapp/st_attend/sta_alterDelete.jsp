@@ -19,9 +19,9 @@ String inTime = request.getParameter("inTime");
 String outTime = request.getParameter("outTime");
 System.out.println(outTime.length());
 if(!outTime.equals("null")) {
-	outTime = outTime.substring(0, outTime.indexOf("."));
+	outTime = outTime.substring(0, (outTime.indexOf(".") < 0 ? outTime.length() : outTime.indexOf(".")));
 }
-inTime = inTime.substring(0, inTime.indexOf("."));
+inTime = inTime.substring(0, (inTime.indexOf(".") < 0 ? inTime.length() : inTime.indexOf(".")));
 String id = request.getParameter("id");
 
 

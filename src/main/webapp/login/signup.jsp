@@ -194,11 +194,11 @@ StudentCtrl stCtrl = new StudentCtrl();
                             for(int i = 0; i < staList.size(); i++) {   
                                 if(staList.get(i).getStaAbsent() == null)  {
                                     String a = staList.get(i).getStaIn();
-                                    String inTime = a.substring(a.indexOf(" ") + 1, a.indexOf("."));
+                                    String inTime = a.substring(a.indexOf(" ") + 1, (a.indexOf(".") < 0 ? a.length() : a.indexOf(".")));
                                      String b = staList.get(i).getStaOut();
                                     String outTime = "";
                                     if(b != null)   {
-                                       outTime = b.substring(b.indexOf(" ") + 1, b.indexOf("."));
+                                       outTime = b.substring(b.indexOf(" ") + 1, (b.indexOf(".") < 0 ? b.length() : b.indexOf(".")));
                                     }
                                     if(outTime.length() > 6)   {
                                     	%>
@@ -217,11 +217,11 @@ StudentCtrl stCtrl = new StudentCtrl();
                                     <span style="color:blue">
                                     <% 
                                     String a = staList.get(i).getStaIn();
-                                    String inTime = a.substring(a.indexOf(" ") + 1, a.indexOf("."));
+                                    String inTime = a.substring(a.indexOf(" ") + 1, (a.indexOf(".") < 0 ? a.length() : a.indexOf(".")));
                                     String b = staList.get(i).getStaOut();
                                     String outTime = "";
                                     if(b != null)   {
-                                       outTime = b.substring(b.indexOf(" ") + 1, b.indexOf("."));
+                                       outTime = b.substring(b.indexOf(" ") + 1, (b.indexOf(".") < 0 ? b.length() : b.indexOf(".")));
                                     }
                                     if(outTime.length() > 6)   {
                                     	%>
@@ -318,11 +318,11 @@ StudentCtrl stCtrl = new StudentCtrl();
                             for(int i = 0; i < staList.size(); i++) {   
                             	if(staList.get(i).getStaAbsent() == null)  {
 	                                String a = staList.get(i).getStaIn();
-	                                String inTime = a.substring(a.indexOf(" ") + 1, a.indexOf("."));
+	                                String inTime = a.substring(a.indexOf(" ") + 1, (a.indexOf(".") < 0 ? a.length() : a.indexOf(".")));
 	                                String b = staList.get(i).getStaOut();
 	                                String outTime = "";
 	                                if(b != null)   {
-	                                   outTime = b.substring(b.indexOf(" ") + 1, b.indexOf("."));
+	                                   outTime = b.substring(b.indexOf(" ") + 1, (b.indexOf(".") < 0 ? b.length() : b.indexOf(".")));
 	                                }
 	                                if(outTime.length() > 6)   {
 	                                	%>
@@ -341,11 +341,11 @@ StudentCtrl stCtrl = new StudentCtrl();
                             		<span style="color:blue">
                             		<% 
                             		String a = staList.get(i).getStaIn();
-                                    String inTime = a.substring(a.indexOf(" ") + 1, a.indexOf("."));
+                                    String inTime = a.substring(a.indexOf(" ") + 1, (a.indexOf(".") < 0 ? a.length() : a.indexOf(".")));
                                     String b = staList.get(i).getStaOut();
                                     String outTime = "";
                                     if(b != null)   {
-                                       outTime = b.substring(b.indexOf(" ") + 1, b.indexOf("."));
+                                       outTime = b.substring(b.indexOf(" ") + 1, (b.indexOf(".") < 0 ? b.length() : b.indexOf(".")));
                                     }
                                     if(outTime.length() > 6)   {
                                     	%>
@@ -440,11 +440,11 @@ StudentCtrl stCtrl = new StudentCtrl();
                            for(int i = 0; i < staList.size(); i++) {   
                                 if(staList.get(i).getStaAbsent() == null)  {
                                     String a = staList.get(i).getStaIn();
-                                    String inTime = a.substring(a.indexOf(" ") + 1, a.indexOf("."));
+                                    String inTime = a.substring(a.indexOf(" ") + 1, (a.indexOf(".") < 0 ? a.length() : a.indexOf(".")));
                                     String b = staList.get(i).getStaOut();
                                     String outTime = "";
                                     if(b != null)   {
-                                       outTime = b.substring(b.indexOf(" ") + 1, b.indexOf("."));
+                                       outTime = b.substring(b.indexOf(" ") + 1, (b.indexOf(".") < 0 ? b.length() : b.indexOf(".")));
                                     }
                                     if(outTime.length() > 6)   {
                                     	%>
@@ -463,11 +463,11 @@ StudentCtrl stCtrl = new StudentCtrl();
                                     <span style="color:blue">
                                     <% 
                                     String a = staList.get(i).getStaIn();
-                                    String inTime = a.substring(a.indexOf(" ") + 1, a.indexOf("."));
+                                    String inTime = a.substring(a.indexOf(" ") + 1, (a.indexOf(".") < 0 ? a.length() : a.indexOf(".")));
                                     String b = staList.get(i).getStaOut();
                                     String outTime = "";
                                     if(b != null)   {
-                                       outTime = b.substring(b.indexOf(" ") + 1, b.indexOf("."));
+                                       outTime = b.substring(b.indexOf(" ") + 1, (b.indexOf(".") < 0 ? b.length() : b.indexOf(".")));
                                     }
                                     if(outTime.length() > 6)   {
                                     	%>

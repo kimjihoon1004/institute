@@ -28,7 +28,7 @@ function checkTime()    {
     String id = request.getParameter("id");
     String name = request.getParameter("name");
     String inTime = request.getParameter("inTime");
-    inTime = inTime.substring(0, inTime.indexOf("."));
+    inTime = inTime.substring(0, (inTime.indexOf(".") < 0 ? inTime.length() : inTime.indexOf(".")));
     String date = request.getParameter("date");
     
     StaItem staItem = new StaItem();

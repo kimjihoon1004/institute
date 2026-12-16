@@ -36,9 +36,9 @@ function checkTime()    {
 		outTime = "X";
 	}
 	else{
-		outTime = outTime.substring(0, inTime.indexOf("."));
+		outTime = outTime.substring(0, (inTime.indexOf(".") < 0 ? inTime.length() : inTime.indexOf(".")));
 	}
-    inTime = inTime.substring(0, inTime.indexOf("."));
+    inTime = inTime.substring(0, (inTime.indexOf(".") < 0 ? inTime.length() : inTime.indexOf(".")));
     String id = request.getParameter("id");
    
     
